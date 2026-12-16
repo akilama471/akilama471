@@ -166,3 +166,21 @@ Laravel, Flutter, React, Python.
 
 | Project         | Link              | Description        |
 |-----------------|-------------------|--------------------|
+
+</br>
+
+***
+
+### Open Source Adavance Wordpress Plugins
+
+| Project         | Link              | Description        |
+|-----------------|-------------------|--------------------|
+| Image Optimization | <a href="https://github.com/akilama471/nextgenware-image-optimizer">View Repo</a> | Advance image optimization plugin with premium feature |
+| Product Filter | <a href="https://github.com/akilama471/nextgenware-advance-filter">View Repo</a> | Advance woocommerce product filter plugin with premium feature |
+| Custome Status | <a href="https://github.com/akilama471/nextgenware-custom-status">View Repo</a> | Custome woocommerce product status plugin with premium feature |
+| Product Sales | <a href="https://github.com/akilama471/nextgenware-advance-sales">View Repo</a> | Advance woocommerce product sales plugin with premium feature |
+| Price Card | <a href="https://github.com/akilama471/nextgenware-price-card">View Repo</a> | Custome Price card dispaly plugin |
+| WebMCP | <a href="https://github.com/akilama471/nextgenware-woocommerce-ai-bridge">View Repo</a> | Advance WebMCP plugin with premium feature |
+| Repair Status | <a href="https://github.com/akilama471/nextgenware-repair-validator">View Repo</a> | This is a plugin that can be integrated with the NexERP365 system to monitor the repair status of items |
+
+</br>
